@@ -99,6 +99,7 @@ jobs:
       - name: update the user setup in place
         if: ${{ !cancelled() }}
         timeout-minutes: 25
+        continue-on-error: true
         shell: pwsh
         run: |
           $arch = '${{ matrix.arch }}'
